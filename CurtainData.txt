@@ -1,0 +1,5 @@
+Curtain ID: 3452
+Curtain Colour: green
+Curtain Price: 56789.0
+Curtain Type: silk
+---------------------------
